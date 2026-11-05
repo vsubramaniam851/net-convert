@@ -1,5 +1,5 @@
 # Network Architecture Conversion using Representational Alignment
-### [Network of Theseus]() | [Optimization Prior]()
+### [Network of Theseus](https://arxiv.org/abs/2512.04198) | [Optimization Prior]()
 
 [Vighnesh Subramaniam](https://vsubramaniam851.github.io/),
 [Colin Conwell](https://colinconwell.github.io/),
